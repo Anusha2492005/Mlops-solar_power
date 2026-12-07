@@ -1,0 +1,1 @@
+pandas\nnumpy\nscikit-learn==1.6.1\nmlflow\nfastapi\nuvicorn\njoblib\npytest\nopenpyxl\n

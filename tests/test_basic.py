@@ -1,0 +1,1 @@
+def test_basic_math():\n    assert 2 + 2 == 4\n
