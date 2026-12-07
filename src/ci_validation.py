@@ -69,4 +69,4 @@ model.fit(Xtr, ytr)
 accuracy = accuracy_score(yte, model.predict(Xte))
 
 print("CI validation accuracy:", accuracy)
-print("CI model validation passed.")\n
+print("CI model validation passed.")
