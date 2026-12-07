@@ -27,4 +27,4 @@ jobs:
         run: pytest -q
 
       - name: Validate model training
-        run: python -m src.ci_validation\n
+        run: python -m src.ci_validation
