@@ -1,16 +1,9 @@
-from pathlib import Path
-
-# files where every \n should be a new line
-for name in ["requirements.txt", "tests/test_basic.py", ".gitignore"]:
-    p = Path(name)
-    p.write_text(p.read_text(encoding="utf-8").replace("\\n", "\n"), encoding="utf-8")
-
-# files where only the extra \n at the end is wrong
-for name in [".github/workflows/mlops-ci.yml", "src/ci_validation.py"]:
-    p = Path(name)
-    text = p.read_text(encoding="utf-8").rstrip()
-    if text.endswith("\\n"):
-        text = text[:-2]
-    p.write_text(text + "\n", encoding="utf-8")
-
-print("Files fixed")
+pandas
+numpy
+scikit-learn==1.6.1
+mlflow
+fastapi
+uvicorn
+joblib
+pytest
+openpyxl
