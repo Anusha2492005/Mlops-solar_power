@@ -1,1 +1,9 @@
-pandas\nnumpy\nscikit-learn==1.6.1\nmlflow\nfastapi\nuvicorn\njoblib\npytest\nopenpyxl\n
+pandas
+numpy
+scikit-learn==1.9.1
+mlflow
+fastapi
+uvicorn
+joblib
+pytest
+openpyxl

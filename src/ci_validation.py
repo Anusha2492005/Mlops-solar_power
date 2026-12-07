@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import StandardScaler, OneHotEncoder
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 
@@ -43,8 +43,6 @@ if nums:
     ]), nums))
 
 if cats:
-    from sklearn.preprocessing import OneHotEncoder
-
     parts.append(("cat", Pipeline([
         ("imputer", SimpleImputer(strategy="most_frequent")),
         ("encoder", OneHotEncoder(handle_unknown="ignore"))
@@ -69,4 +67,4 @@ model.fit(Xtr, ytr)
 accuracy = accuracy_score(yte, model.predict(Xte))
 
 print("CI validation accuracy:", accuracy)
-print("CI model validation passed.")\n
+print("CI model validation passed.")

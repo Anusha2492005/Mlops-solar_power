@@ -1,1 +1,4 @@
-mlruns/\n__pycache__/\n.ipynb_checkpoints/\n*.pyc\n
+mlruns/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
